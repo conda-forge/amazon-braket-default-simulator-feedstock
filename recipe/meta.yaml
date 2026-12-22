@@ -1,5 +1,5 @@
 {% set name = "amazon-braket-default-simulator" %}
-{% set version = "1.43.2" %}
+{% set version = "1.43.3" %}
 {% set python_min = "3.11" %}
 
 
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 33a8651e04760b7873f63cb2b92769da6bd5416e792a67242e588a44d015dd2c
+  sha256: 2b57f608f37581793e701eab84c3c67ff5a31acdbed2b7f2c03c54eb0cefdbe3
 
 build:
   number: 0
